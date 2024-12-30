@@ -65,6 +65,7 @@ Coupon (쿠폰)
 couponId: 쿠폰 ID
 name: 쿠폰 이름
 discountAmount: 할인 금액
+maxIssuance: 발급 수량
 createdAt: 쿠폰 발급일
 expiredAt: 쿠폰 만료일
 
