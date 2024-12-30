@@ -94,9 +94,9 @@ dailyQuantitySold: 해당 날짜의 판매량
 lastUpdated: 마지막 업데이트 시각
 ```
 ## Sequence Diagram
-![Untitled diagram-2024-12-30-074005](https://github.com/user-attachments/assets/ba768617-6840-425d-9925-d92042fd8b3a)
+![seq](https://github.com/user-attachments/assets/ad582afe-7e49-420a-97e8-93e2f90804ed)
 
 ## Flowchart
-![Untitled diagram-2024-12-30-075213](https://github.com/user-attachments/assets/47380836-b4ba-4cba-8a73-8fb14daffbac)
+![Flow](https://github.com/user-attachments/assets/e305bbe6-3b1d-45b4-9ecb-4230cabb5085)
 
 ---
