@@ -51,7 +51,6 @@ Order (주문)
 
 orderId: 주문 ID
 userId: 사용자 ID
-charts: 주문할 상품 목록 (상품 ID, 수량)
 totalAmount: 총 결제 금액
 discountAmount: 적용된 할인 금액
 finalAmount: 최종 결제 금액 (총 금액 - 할인)
