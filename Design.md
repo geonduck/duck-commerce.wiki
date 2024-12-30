@@ -51,6 +51,15 @@ orderStatus: 주문 상태 (주문 중, 완료, 취소 등)
 createdAt: 주문 생성일
 updatedAt: 주문 상태 업데이트 시각
 
+Payment (결제)
+
+paymentId: 결제 ID
+orderId: 주문 ID (Foreign Key)
+paymentAmount: 결제 금액
+paymentStatus: 결제 상태 (성공, 실패 등)
+createdAt: 결제 처리일
+updatedAt: 결제 상태 업데이트 시각
+
 OrderHistory (주문 이력)
 
 historyId: 이력 ID
@@ -92,6 +101,7 @@ productId: 상품 ID
 date: 판매가 발생한 날짜
 dailyQuantitySold: 해당 날짜의 판매량
 lastUpdated: 마지막 업데이트 시각
+
 ```
 ## Sequence Diagram
 ![seq](https://github.com/user-attachments/assets/ad582afe-7e49-420a-97e8-93e2f90804ed)
