@@ -97,5 +97,6 @@ lastUpdated: 마지막 업데이트 시각
 ![Untitled diagram-2024-12-30-074005](https://github.com/user-attachments/assets/ba768617-6840-425d-9925-d92042fd8b3a)
 
 ## Flowchart
-![Untitled diagram-2024-12-30-070838](https://github.com/user-attachments/assets/dc8d9d98-5cac-4171-a55f-237d687629eb)
+![Untitled diagram-2024-12-30-075213](https://github.com/user-attachments/assets/47380836-b4ba-4cba-8a73-8fb14daffbac)
+
 ---
