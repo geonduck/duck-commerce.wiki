@@ -79,12 +79,14 @@ issuedAt: 만료일
 usedAt: 사용일
 
 ProductSalesSummary (상품 통계)
+
 productId: 상품 ID
 name: 상품 이름
 totalQuantitySold: 누적 판매량
 lastUpdated: 마지막 업데이트 시각
 
 ProductDailySales (날짜별 판매량)
+
 productId: 상품 ID
 date: 판매가 발생한 날짜
 dailyQuantitySold: 해당 날짜의 판매량
