@@ -2,7 +2,8 @@
 [Milestone](https://www.notion.so/16bb66df2fa7805dbbc0ebdde34eae46?pvs=21)
 
 ---
-# V5
+# V7
+
 ```
 Balance (잔액)
 
@@ -101,8 +102,8 @@ productId: 상품 ID
 date: 판매가 발생한 날짜
 dailyQuantitySold: 해당 날짜의 판매량
 lastUpdated: 마지막 업데이트 시각
-
 ```
+---
 ## Sequence Diagram
 ![seq](https://github.com/user-attachments/assets/ad582afe-7e49-420a-97e8-93e2f90804ed)
 
