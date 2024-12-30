@@ -40,6 +40,13 @@ amount: 수량
 createdAt: 생성일
 updatedAt: 수정일
 
+OrderItem (주문 상품)
+orderId: 주문 ID
+cartId: 장바구니 ID
+userId: 사용자 ID
+paymentId: 상품 ID
+amount: 수량
+
 Order (주문)
 
 orderId: 주문 ID
@@ -109,3 +116,11 @@ lastUpdated: 마지막 업데이트 시각
 
 ---
 ## Sequence Diagram
+![Charging](https://github.com/user-attachments/assets/e6529f08-ca7b-41f4-9800-589e3baf506b)
+![Coupon](https://github.com/user-attachments/assets/5cead1f5-d883-4aa7-936a-9ec2e8c4f0c9)
+![Shopping Cart](https://github.com/user-attachments/assets/cdcdf055-ccfe-4efb-bcac-6b3f74aec66a)
+![Order](https://github.com/user-attachments/assets/2ac94f7a-c850-4e6e-9d7b-ce55a3246780)
+![Pay](https://github.com/user-attachments/assets/1e7e75d0-59b0-4ede-a7ad-9c63db56a907)
+![top5](https://github.com/user-attachments/assets/b35f7b93-d580-4c9d-8f46-b6ebdc63816b)
+
+
