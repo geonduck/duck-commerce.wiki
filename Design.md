@@ -2,7 +2,7 @@
 [Milestone](https://www.notion.so/16bb66df2fa7805dbbc0ebdde34eae46?pvs=21)
 
 ---
-# V2
+# V3
 ```
 Balance (잔액)
 
@@ -94,7 +94,7 @@ dailyQuantitySold: 해당 날짜의 판매량
 lastUpdated: 마지막 업데이트 시각
 ```
 ## Sequence Diagram
-![Untitled diagram-2024-12-30-072658](https://github.com/user-attachments/assets/a5047511-098d-452b-a364-e804220cb5f3)
+![Untitled diagram-2024-12-30-074005](https://github.com/user-attachments/assets/ba768617-6840-425d-9925-d92042fd8b3a)
 
 ## Flowchart
 ![Untitled diagram-2024-12-30-070838](https://github.com/user-attachments/assets/dc8d9d98-5cac-4171-a55f-237d687629eb)
