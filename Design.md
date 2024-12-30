@@ -3,6 +3,7 @@
 
 ---
 # V1
+```
 Balance (잔액)
 
 userId: 사용자 ID
@@ -88,7 +89,7 @@ productId: 상품 ID
 date: 판매가 발생한 날짜
 dailyQuantitySold: 해당 날짜의 판매량
 lastUpdated: 마지막 업데이트 시각
-
+```
 ## Sequence Diagram
 ![Sequence Diagram](https://github.com/user-attachments/assets/ae69af47-150f-43a0-84a9-094ecfdf01fe)
 ## Flowchart
