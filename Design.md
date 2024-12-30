@@ -2,7 +2,7 @@
 [Milestone](https://www.notion.so/16bb66df2fa7805dbbc0ebdde34eae46?pvs=21)
 
 ---
-# V1
+# V2
 ```
 Balance (잔액)
 
@@ -96,5 +96,5 @@ lastUpdated: 마지막 업데이트 시각
 ## Sequence Diagram
 ![Sequence Diagram](https://github.com/user-attachments/assets/ae69af47-150f-43a0-84a9-094ecfdf01fe)
 ## Flowchart
-![Flowchart](https://github.com/user-attachments/assets/db5106b1-2b8f-4e3c-b507-fd8e7f265c59)
+![Untitled diagram-2024-12-30-070838](https://github.com/user-attachments/assets/dc8d9d98-5cac-4171-a55f-237d687629eb)
 ---
