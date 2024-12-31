@@ -116,11 +116,17 @@ ProductDailySales (날짜별 판매량)
 
 ---
 ## Sequence Diagram
+### Charging
 ![Charging](https://github.com/user-attachments/assets/e6529f08-ca7b-41f4-9800-589e3baf506b)
+### Coupon
 ![Coupon](https://github.com/user-attachments/assets/5cead1f5-d883-4aa7-936a-9ec2e8c4f0c9)
+### Shopping Cart
 ![Shopping Cart](https://github.com/user-attachments/assets/cdcdf055-ccfe-4efb-bcac-6b3f74aec66a)
+### Order
 ![Order](https://github.com/user-attachments/assets/2ac94f7a-c850-4e6e-9d7b-ce55a3246780)
-![Pay](https://github.com/user-attachments/assets/1e7e75d0-59b0-4ede-a7ad-9c63db56a907)
+### Pay
+![Untitled diagram-2024-12-31-142624](https://github.com/user-attachments/assets/571633f7-d8d4-4051-b9e7-3ac6c24e6822)
+### top5
 ![top5](https://github.com/user-attachments/assets/b35f7b93-d580-4c9d-8f46-b6ebdc63816b)
 
 
