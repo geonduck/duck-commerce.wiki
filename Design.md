@@ -2,7 +2,7 @@
 [Milestone](https://www.notion.so/16bb66df2fa7805dbbc0ebdde34eae46?pvs=21)
 
 ---
-# V9
+# V10
 
 ```
 Balance (잔액)
@@ -112,7 +112,7 @@ ProductDailySales (날짜별 판매량)
 ```
 ---
 ## Flowchart
-![Flow](https://github.com/user-attachments/assets/e305bbe6-3b1d-45b4-9ecb-4230cabb5085)
+![diagram-export-2025 -1 -1 -오전-11_46_36](https://github.com/user-attachments/assets/e51501ea-fd11-496a-a8f0-27f34b03f86a)
 
 ---
 ## Sequence Diagram
