@@ -125,7 +125,7 @@ ProductDailySales (날짜별 판매량)
 ### Order
 ![Order](https://github.com/user-attachments/assets/2ac94f7a-c850-4e6e-9d7b-ce55a3246780)
 ### Pay
-![Untitled diagram-2024-12-31-142624](https://github.com/user-attachments/assets/571633f7-d8d4-4051-b9e7-3ac6c24e6822)
+![Untitled diagram-2025-01-01-031343](https://github.com/user-attachments/assets/aa89626c-cafe-4abe-a52f-b2355761fa2a)
 ### top5
 ![top5](https://github.com/user-attachments/assets/b35f7b93-d580-4c9d-8f46-b6ebdc63816b)
 
