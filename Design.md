@@ -17,6 +17,9 @@
 ![diagram-export-2025 -1 -1 -오후-6_21_46](https://github.com/user-attachments/assets/d9bd7c16-ce75-4d5c-83cb-2b228867e1e9)
 ![diagram-export-2025 -1 -1 -오후-6_21_52](https://github.com/user-attachments/assets/1d576cd9-f71a-4f3a-9db6-8463019ecce4)
 ---
+# ERD
+
+---
 ![diagram-export-2025 -1 -1 -오후-6_25_31](https://github.com/user-attachments/assets/25ff645e-af36-4818-9694-946b894f4966)
 
 ```
