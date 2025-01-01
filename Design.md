@@ -2,11 +2,27 @@
 [Milestone](https://www.notion.so/16bb66df2fa7805dbbc0ebdde34eae46?pvs=21)
 
 ---
-# V10
+# V15
+
+---
+## Flowchart
+![diagram-export-2025 -1 -1 -오전-11_46_36](https://github.com/user-attachments/assets/e51501ea-fd11-496a-a8f0-27f34b03f86a)
+
+---
+## Sequence Diagram
+![diagram-export-2025 -1 -1 -오후-6_20_46](https://github.com/user-attachments/assets/bf6e6b6d-53b8-44d5-b7d6-19286c6599a7)
+![diagram-export-2025 -1 -1 -오후-6_21_15](https://github.com/user-attachments/assets/48e554a9-5f18-4810-8446-2368c3c5e475)
+![diagram-export-2025 -1 -1 -오후-6_21_35](https://github.com/user-attachments/assets/298dece7-32cd-4241-90f4-2f3107e1be57)
+![diagram-export-2025 -1 -1 -오후-6_21_41](https://github.com/user-attachments/assets/5a7ccc6d-b62a-4fa6-80a4-af9fa1e24e89)
+![diagram-export-2025 -1 -1 -오후-6_21_46](https://github.com/user-attachments/assets/d9bd7c16-ce75-4d5c-83cb-2b228867e1e9)
+![diagram-export-2025 -1 -1 -오후-6_21_52](https://github.com/user-attachments/assets/1d576cd9-f71a-4f3a-9db6-8463019ecce4)
+---
+![diagram-export-2025 -1 -1 -오후-6_25_31](https://github.com/user-attachments/assets/25ff645e-af36-4818-9694-946b894f4966)
 
 ```
 Balance (잔액)
 
+	balanceId: 잔액 ID
 	userId: 사용자 ID
 	amount: 잔액 금액
 	lastUpdated: 마지막 업데이트 시각
@@ -15,10 +31,11 @@ BalanceHistory (잔액 이력)
 
 	historyId: 이력 ID
 	userId: 사용자 ID
+	balanceId: 잔액 ID
 	amountChanged: 변화한 금액
 	balanceBefore: 이전 잔액
 	balanceAfter: 이후 잔액
-	reason: 변화 상태 // 충전, 결제 등
+	status: 변화 상태 // 충전, 결제 등
 	associatedOrderId: 결제 관련 주문 ID
 	createdAt: 시간
 
@@ -96,7 +113,7 @@ CouponAssignment (쿠폰 발급 및 사용 정보)
 	issuedAt: 만료일
 	usedAt: 사용일
 
-ProductSalesSummary (상품 통계)
+ProductSalesSummary (상품 통계) -> view 사용 예정
 
 	productId: 상품 ID
 	name: 상품 이름
@@ -110,23 +127,3 @@ ProductDailySales (날짜별 판매량)
 	dailyQuantitySold: 해당 날짜의 판매량
 	lastUpdated: 마지막 업데이트 시각
 ```
----
-## Flowchart
-![diagram-export-2025 -1 -1 -오전-11_46_36](https://github.com/user-attachments/assets/e51501ea-fd11-496a-a8f0-27f34b03f86a)
-
----
-## Sequence Diagram
-### Charging
-![Charging](https://github.com/user-attachments/assets/e6529f08-ca7b-41f4-9800-589e3baf506b)
-### Coupon
-![Coupon](https://github.com/user-attachments/assets/5cead1f5-d883-4aa7-936a-9ec2e8c4f0c9)
-### Shopping Cart
-![Shopping Cart](https://github.com/user-attachments/assets/cdcdf055-ccfe-4efb-bcac-6b3f74aec66a)
-### Order
-![Order](https://github.com/user-attachments/assets/2ac94f7a-c850-4e6e-9d7b-ce55a3246780)
-### Pay
-![Untitled diagram-2025-01-01-031343](https://github.com/user-attachments/assets/aa89626c-cafe-4abe-a52f-b2355761fa2a)
-### top5
-![top5](https://github.com/user-attachments/assets/b35f7b93-d580-4c9d-8f46-b6ebdc63816b)
-
-
