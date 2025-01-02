@@ -81,14 +81,14 @@
         
         ```json
         {
-          "error": "NO_COUPON_LEFT",
-          "message": "할당된 쿠폰이 없습니다."
+          "error": "COUPON_NOT_FOUND",
+          "message": "해당 쿠폰이 존재하지 않습니다."
         }
         
         ```
         
 - **Error**:
-    - `409 Conflict` No coupons left
+    - `409 Conflict` Coupon not found
 
 ---
 
