@@ -7,7 +7,7 @@
     - Body:
         
         ```json
-        
+        {
           "userId": "string",
           "amount": "double"
         }
