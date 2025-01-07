@@ -1,12 +1,11 @@
 
 ## Flowchart
-![diagram-export-2025 -1 -1 -오전-11_46_36](https://github.com/user-attachments/assets/e51501ea-fd11-496a-a8f0-27f34b03f86a)
+![flow](https://github.com/user-attachments/assets/34bdc83a-df6d-4170-b6ab-3913f2785554)
 
 ---
 ## Sequence Diagram
-![charging](https://github.com/user-attachments/assets/98e67dc1-bf39-4e84-9ee6-38d77b2e5b62)
-![coupon](https://github.com/user-attachments/assets/d94d5dee-d438-4484-8f42-d50f0643b178)
-![shopping](https://github.com/user-attachments/assets/1bcea79a-3225-4f1c-b9be-b1e334db28ac)
-![order](https://github.com/user-attachments/assets/7675e4ce-5547-4481-bc74-bf7ae3cb8cbc)
-![pay](https://github.com/user-attachments/assets/6fb50ba3-92eb-403c-b17e-93b8b381759e)
-![product](https://github.com/user-attachments/assets/af6b88a1-efd9-446c-9ae1-ad7a5c55d73f)
+![charging](https://github.com/user-attachments/assets/c3cf6239-2f76-45b3-aacb-b48ac4e20fa1)
+![product](https://github.com/user-attachments/assets/90e1f20a-59d4-46b3-9818-d1fbc9345df9)
+![coupon](https://github.com/user-attachments/assets/72739175-ca7d-4e15-9165-bf94a5ac5132)
+![order](https://github.com/user-attachments/assets/c5263e2b-dfd5-4625-b98c-1b012442253d)
+![pay](https://github.com/user-attachments/assets/37469dcc-7784-436e-9ad4-314282d93855)
